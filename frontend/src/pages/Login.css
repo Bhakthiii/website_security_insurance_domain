@@ -1,0 +1,167 @@
+
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #ffffff;
+}
+
+.login-left {
+  padding: 45px 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: linear-gradient(140deg, #102b59, #176bd1);
+  color: white;
+}
+
+.login-brand {
+  font-size: 25px;
+  font-weight: 800;
+}
+
+.login-welcome {
+  max-width: 500px;
+  margin: auto 0;
+}
+
+.login-label {
+  color: #a8d3ff;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.login-welcome h1 {
+  margin-top: 22px;
+  font-size: clamp(35px, 4vw, 52px);
+  line-height: 1.2;
+}
+
+.login-welcome p {
+  margin-top: 22px;
+  color: #d6e6fb;
+  line-height: 1.8;
+}
+
+.login-security {
+  margin-top: 35px;
+  padding: 15px;
+  background: rgba(255,255,255,0.12);
+  border-radius: 9px;
+}
+
+.login-right {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 8%;
+}
+
+.login-form {
+  width: 100%;
+  max-width: 420px;
+}
+
+.login-form h2 {
+  color: #102b59;
+  font-size: 29px;
+}
+
+.login-form > p {
+  margin-top: 10px;
+  margin-bottom: 32px;
+  color: #77849a;
+  font-size: 14px;
+}
+
+.login-form form > label {
+  display: block;
+  margin: 20px 0 9px;
+  color: #344763;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.login-form form > input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #dce5f0;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.login-form form > input:focus {
+  border-color: #176bd1;
+  box-shadow: 0 0 0 3px #176bd11c;
+}
+
+.login-options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 20px 0;
+  gap: 10px;
+  font-size: 12px;
+}
+
+.remember-label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: #65738a;
+}
+
+.login-options a,
+.register-link a {
+  color: #176bd1;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.login-submit {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #176bd1;
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.login-submit:hover {
+  background: #1055ad;
+}
+
+.register-link {
+  margin-top: 28px;
+  text-align: center;
+  font-size: 13px;
+  color: #68768b;
+}
+
+.back-home {
+  display: block;
+  margin-top: 35px;
+  text-align: center;
+  color: #176bd1;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+@media (max-width: 750px) {
+  .login-page {
+    grid-template-columns: 1fr;
+  }
+
+  .login-left {
+    min-height: 300px;
+    padding: 30px;
+  }
+
+  .login-right {
+    padding: 45px 25px;
+  }
+}
